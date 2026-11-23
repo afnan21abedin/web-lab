@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSE 3154 | Web Programming Sessional</title>
+
+    <style>
+        body {
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 32px 20px 48px;
+            background: #ffffff;
+            color: #000000;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        h1 {
+            font-size: 1.8rem;
+            margin: 0 0 6px;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 1.25rem;
+            margin: 28px 0 8px;
+            padding-bottom: 4px;
+            border-bottom: 1px solid #999999;
+        }
+
+        h3 {
+            font-size: 1.05rem;
+            margin: 16px 0 6px;
+        }
+
+        header {
+            text-align: center;
+            padding-bottom: 14px;
+            border-bottom: 2px solid #000000;
+        }
+
+        header p {
+            margin: 2px 0;
+        }
+
+        p {
+            margin: 8px 0;
+        }
+
+        ul, ol {
+            padding-left: 26px;
+        }
+
+        li {
+            margin: 4px 0;
+        }
+
+        code, pre {
+            font-family: Consolas, "Courier New", monospace;
+            font-size: 0.92rem;
+        }
+
+        pre {
+            padding: 12px 14px;
+            border: 1px solid #999999;
+            overflow-x: auto;
+            line-height: 1.45;
+        }
+
+        table {
+            border-collapse: collapse;
+            margin: 10px 0;
+        }
+
+        th, td {
+            border: 1px solid #999999;
+            padding: 6px 10px;
+            text-align: left;
+        }
+
+        footer {
+            margin-top: 36px;
+            padding-top: 10px;
+            border-top: 1px solid #999999;
+            text-align: center;
+            font-size: 0.92rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Web Programming Sessional</h1>
+        <p><strong>Course Code:</strong> CSE 3154</p>
+        <p><strong>Instructor:</strong> Md. Rakibul Islam, Lecturer, Department of ETE</p>
+        <p>Lecture 01 — Introduction to the Course and GitHub Workflow</p>
+        <p><strong>Lab Date:</strong> 17 November 2026</p>
+        <p><strong>Name:</strong> Md Afnan Abedin &nbsp;|&nbsp; <strong>Roll:</strong> 2304010</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>1. Course Overview</h2>
+
+            <p>
+                This session introduced the Web Programming Sessional course and the
+                technologies that will be used during the laboratory work.
+            </p>
+
+            <p>The technologies mentioned in class are:</p>
+
+            <ul>
+                <li><strong>HTML:</strong> Creates the structure and content of a web page.</li>
+                <li><strong>CSS:</strong> Controls the appearance and layout of a web page.</li>
+                <li><strong>JavaScript:</strong> Adds interaction and dynamic behaviour to a web page.</li>
+                <li><strong>PHP:</strong> Runs server-side code and can process data sent from a web page.</li>
+                <li><strong>MySQL:</strong> Stores and manages data in a database.</li>
+            </ul>
+
+            <p>
+                <strong>Basic learning order:</strong> Start with HTML, then learn CSS and
+                JavaScript. PHP and MySQL are used for server-side programming and database work.
+            </p>
+        </section>
+
+        <section>
+            <h2>2. Creating a GitHub Account</h2>
+
+            <ol>
+                <li>Visit <a href="https://github.com/" target="_blank">github.com</a>.</li>
+                <li>Select <strong>Sign up</strong>.</li>
+                <li>Enter an email address, create a password and choose a username.</li>
+                <li>Complete the verification steps.</li>
+                <li>Verify the email address if GitHub asks you to do so.</li>
+                <li>Sign in to the account.</li>
+            </ol>
+        </section>
+
+        <section>
+            <h2>3. Creating the Course Repository</h2>
+
+            <p>
+                A repository (repo) is a place on GitHub where project files, source code and
+                documents are stored.
+            </p>
+
+            <ol>
+                <li>Sign in to GitHub and click the <strong>+</strong> icon.</li>
+                <li>Select <strong>New repository</strong>.</li>
+                <li>
+                    Enter a repository name using your roll number followed by the course code,
+                    for example <code>2304010_CSE_3154</code>.
+                </li>
+                <li>
+                    Choose <strong>Public</strong> or <strong>Private</strong>, according to the
+                    course instruction.
+                </li>
+                <li>Click <strong>Create repository</strong>.</li>
+            </ol>
+
+            <p><strong>Repository name:</strong> <code>2304010_CSE_3154</code></p>
+        </section>
+
+        <section>
+            <h2>4. Suggested Repository Structure</h2>
+
+            <p>
+                Keep each lab in a separate folder. Upload both the report PDF and the code
+                files for that lab.
+            </p>
+
+<pre>2304010_CSE_3154/
+├── README.md
+├── Lab-01/
+│   ├── Report/
+│   │   └── Lab-01-Report.pdf
+│   └── Code/
+│       ├── index.html
+│       ├── style.css
+│       └── script.js
+├── Lab-02/
+│   ├── Report/
+│   └── Code/
+└── ...</pre>
+
+            <p>
+                <strong>How to organise your work:</strong> Keep each lab in its own folder.
+                Inside it, create separate <strong>Report</strong> and <strong>Code</strong>
+                folders. Put the PDF report in <strong>Report</strong> and all related source
+                files in <strong>Code</strong>.
+            </p>
+
+            <p>
+                The folder and file names above are a suggested organisation method. Follow any
+                different naming format announced by the course teacher.
+            </p>
+        </section>
+
+        <section>
+            <h2>5. Uploading the Lab Report and Code</h2>
+
+            <h3>Using the GitHub website</h3>
+
+            <ol>
+                <li>Open your course repository.</li>
+                <li>
+                    Open the relevant lab folder, or create it using
+                    <strong>Add file → Create new file</strong>. A folder can be created by typing
+                    a path such as <code>Lab-01/README.md</code>.
+                </li>
+                <li>Choose <strong>Add file → Upload files</strong>.</li>
+                <li>Select the lab report PDF and the code files from your computer.</li>
+                <li>Check that the correct files and folder paths are shown.</li>
+                <li>
+                    Enter a short commit message, such as
+                    <code>Upload Lab 01 report and code</code>.
+                </li>
+                <li>Click <strong>Commit changes</strong>.</li>
+            </ol>
+
+            <p>
+                <strong>Important:</strong> Upload the actual source code files (for example,
+                <code>.html</code>, <code>.css</code> and <code>.js</code>) as well as the PDF
+                report. Uploading only screenshots or a PDF does not provide the source code.
+            </p>
+        </section>
+
+        <section>
+            <h2>6. What Does "Commit" Mean?</h2>
+
+            <p>
+                A commit is a saved record of changes made to the repository. A commit message
+                briefly describes what was uploaded or changed.
+            </p>
+
+            <p>Examples of useful commit messages:</p>
+
+            <ul>
+                <li><code>Add Lab 01 HTML code</code></li>
+                <li><code>Upload Lab 01 report PDF</code></li>
+                <li><code>Update Lab 01 report and source files</code></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>7. Submission Deadline</h2>
+
+            <p>
+                According to the class instruction, the lab report PDF and code must be uploaded
+                and committed to GitHub before the next lab day's deadline.
+            </p>
+
+            <p><strong>Deadline: Before 12:00 PM (noon) on the next lab day.</strong></p>
+
+            <p>
+                After committing, open the repository and confirm that the PDF and all required
+                code files are visible.
+            </p>
+        </section>
+
+        <section>
+            <h2>8. Lab Submission Checklist</h2>
+
+            <ul>
+                <li>Create and verify a GitHub account.</li>
+                <li>Create the course repository.</li>
+                <li>Organise files by lab number.</li>
+                <li>Upload the lab report in PDF format.</li>
+                <li>Upload the corresponding source code files.</li>
+                <li>Write a meaningful commit message.</li>
+                <li>Commit the changes before 12:00 PM on the next lab day.</li>
+                <li>Check the repository to confirm that the files were uploaded correctly.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>CSE 3154 — Web Programming Sessional</p>
+        <p>Lecture 01 notes prepared from the classroom instructions.</p>
+        <p>Md Afnan Abedin — Roll 2304010</p>
+    </footer>
+
+</body>
+
+</html>
